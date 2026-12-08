@@ -1994,7 +1994,7 @@
   {
     "type": "work",
     "id": "w_160",
-    "name": "Amṛtabindūpaniṣaddīpikā",
+    "name": "Amṛtabindūpaniṣad Dīpikā",
     "alt_names": [],
     "url": "indexes/work_index.html#w_160",
     "places": [],
@@ -2021,6 +2021,69 @@
     "name": "Ātmānātmavivekaprakāśikā",
     "alt_names": [],
     "url": "indexes/work_index.html#w_162",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_163",
+    "name": "Kaivalyopaniṣad Dīpikā",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_163",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_164",
+    "name": "Dakṣiṇāmūrtidhyāna",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_164",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_165",
+    "name": "Nakṣatramālikā",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_165",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_166",
+    "name": "Bodhārya",
+    "alt_names": [
+      "Bodhasāra",
+      "Svātmānirūpaṇa"
+    ],
+    "url": "indexes/work_index.html#w_166",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_167",
+    "name": "Brahmatattvaprakāśikā",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_167",
     "places": [],
     "persons": [
       "Sadāśivendra Sarasvatī [p_21]"
