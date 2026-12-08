@@ -125,7 +125,8 @@
     "id": "p_21",
     "name": "Sadāśivendra Sarasvatī",
     "alt_names": [
-      "Sadāśiva Brahmendra"
+      "Sadāśiva Brahmendra",
+      "Sadāśiva Brahmendrasarasvatī"
     ],
     "url": "indexes/person_index.html#p_21",
     "places": [
@@ -2092,6 +2093,30 @@
   },
   {
     "type": "work",
+    "id": "w_168",
+    "name": "Mahāvākyārthaśodhana",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_168",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_169",
+    "name": "Rāmakṛṣṇendrasarasvatyaṣṭaka",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_169",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
     "id": "w_17",
     "name": "Śāhajivilāsagītā",
     "alt_names": [
@@ -2106,6 +2131,90 @@
     "resided_places": [
       "Svamimalai [l_15]"
     ]
+  },
+  {
+    "type": "work",
+    "id": "w_170",
+    "name": "Vedāntasiddhāntakalpavallī",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_170",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_171",
+    "name": "Kesarāvalī",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_171",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_172",
+    "name": "Śivamānasikapūjā",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_172",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_173",
+    "name": "Śivayogapradīpikā",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_173",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_174",
+    "name": "Saparyāparyāyastava",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_174",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_175",
+    "name": "Sarvavedāntasārasaṅgraha",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_175",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
+  },
+  {
+    "type": "work",
+    "id": "w_176",
+    "name": "Svānubhūtiprakāśikā",
+    "alt_names": [],
+    "url": "indexes/work_index.html#w_176",
+    "places": [],
+    "persons": [
+      "Sadāśivendra Sarasvatī [p_21]"
+    ],
+    "resided_places": []
   },
   {
     "type": "work",
