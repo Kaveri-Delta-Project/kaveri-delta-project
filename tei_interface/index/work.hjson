@@ -172,6 +172,10 @@
     name: Kaliviḍambana
   }
   {
+    xml_id: w_171
+    name: Kesarāvalī
+  }
+  {
     xml_id: w_98
     name: Kulīrāṣṭaka
   }
@@ -198,6 +202,10 @@
   {
     xml_id: w_2
     name: Mahābhāṣyaratnāvali
+  }
+  {
+    xml_id: w_168
+    name: Mahāvākyārthaśodhana
   }
   {
     xml_id: w_112
@@ -340,6 +348,10 @@
     name: Rāmakarṇarasāyaṇastava
   }
   {
+    xml_id: w_169
+    name: Rāmakṛṣṇendrasarasvatyaṣṭaka
+  }
+  {
     xml_id: w_57
     name: Rāmaprasādastava
   }
@@ -358,6 +370,14 @@
   {
     xml_id: w_143
     name: Saparyāparyāya
+  }
+  {
+    xml_id: w_174
+    name: Saparyāparyāyastava
+  }
+  {
+    xml_id: w_175
+    name: Sarvavedāntasārasaṅgraha
   }
   {
     xml_id: w_134
@@ -398,6 +418,10 @@
   {
     xml_id: w_5
     name: Subhadrāpariṇaya
+  }
+  {
+    xml_id: w_176
+    name: Svānubhūtiprakāśikā
   }
   {
     xml_id: w_106
@@ -446,6 +470,10 @@
   {
     xml_id: w_58
     name: Varṇamālāstava
+  }
+  {
+    xml_id: w_170
+    name: Vedāntasiddhāntakalpavallī
   }
   {
     xml_id: w_111
@@ -544,12 +572,20 @@
     name: Śivalīlārṇava
   }
   {
+    xml_id: w_172
+    name: Śivamānasikapūjā
+  }
+  {
     xml_id: w_131
     name: Śivatattvarahasya
   }
   {
     xml_id: w_70
     name: Śivatattvaratnakalikā
+  }
+  {
+    xml_id: w_173
+    name: Śivayogapradīpikā
   }
   {
     xml_id: w_129

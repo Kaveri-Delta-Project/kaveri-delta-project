@@ -23,6 +23,7 @@
         <person xml:id="p_21">
           <persName type="preferred">Sadāśivendra Sarasvatī</persName>
           <persName type="variant">Sadāśiva Brahmendra</persName>
+          <persName type="variant">Sadāśiva Brahmendrasarasvatī</persName>
           <trait type="teacher" key="p_19">
             <label>Nallādhvarin</label>
           </trait>
