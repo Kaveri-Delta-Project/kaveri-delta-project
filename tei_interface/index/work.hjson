@@ -17,7 +17,7 @@
   }
   {
     xml_id: w_160
-    name: Amṛtabindūpaniṣaddīpikā
+    name: Amṛtabindūpaniṣad Dīpikā
   }
   {
     xml_id: w_108
@@ -72,8 +72,16 @@
     name: Bhāṭṭasārasarvasvoddyotacandrikā
   }
   {
+    xml_id: w_166
+    name: Bodhārya
+  }
+  {
     xml_id: w_71
     name: Brahmasūtrakutūhala
+  }
+  {
+    xml_id: w_167
+    name: Brahmatattvaprakāśikā
   }
   {
     xml_id: w_147
@@ -98,6 +106,10 @@
   {
     xml_id: w_138
     name: Dakṣināmūrtimantrārṇavamuktāvali
+  }
+  {
+    xml_id: w_164
+    name: Dakṣiṇāmūrtidhyāna
   }
   {
     xml_id: w_82
@@ -146,6 +158,10 @@
   {
     xml_id: w_107
     name: Kaivalyakalpadruma
+  }
+  {
+    xml_id: w_163
+    name: Kaivalyopaniṣad Dīpikā
   }
   {
     xml_id: w_6
@@ -214,6 +230,10 @@
   {
     xml_id: w_140
     name: Mṛtyuñjayāṣṭaka
+  }
+  {
+    xml_id: w_165
+    name: Nakṣatramālikā
   }
   {
     xml_id: w_120
