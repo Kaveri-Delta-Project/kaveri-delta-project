@@ -661,11 +661,54 @@
   {
     "type": "person",
     "id": "p_72",
-    "name": "Akilāṇṭapāyi Ammāḷ",
-    "alt_names": [
-      "Akilāṇṭapāyi Ammāḷ of Mɑṅkaḷa Vilācam"
-    ],
+    "name": "Akilāṇṭapāyi Ammāḷ of Mɑṅkaḷa Vilācam",
+    "alt_names": [],
     "url": "indexes/person_index.html#p_72",
+    "places": []
+  },
+  {
+    "type": "person",
+    "id": "p_73",
+    "name": "Periya Tarmupāy Ammāl of Mɑṅkaḷa Vilācam",
+    "alt_names": [],
+    "url": "indexes/person_index.html#p_73",
+    "places": []
+  },
+  {
+    "type": "person",
+    "id": "p_74",
+    "name": "Nakarāja Ramāji Paṇitar",
+    "alt_names": [
+      "Araṇmaṉai tēvastāṉa paṇṭtar"
+    ],
+    "url": "indexes/person_index.html#p_74",
+    "places": []
+  },
+  {
+    "type": "person",
+    "id": "p_75",
+    "name": "Kōri Laṭcumipāy Ammāl of Maṅkaḷa Vilācam",
+    "alt_names": [],
+    "url": "indexes/person_index.html#p_75",
+    "places": []
+  },
+  {
+    "type": "person",
+    "id": "p_76",
+    "name": "Ṭ. Tuṟaicāmi Ayyaṅkār",
+    "alt_names": [],
+    "url": "indexes/person_index.html#p_76",
+    "places": []
+  },
+  {
+    "type": "person",
+    "id": "p_77",
+    "name": "Rāṇi Umāmpāpāyi",
+    "alt_names": [
+      "Senior Rāṇi of Civāji",
+      "Tēvastāṉa Ātīṉastar"
+    ],
+    "url": "indexes/person_index.html#p_77",
     "places": []
   },
   {
@@ -3457,6 +3500,26 @@
     "name": "Tañcāvūr Maṇikarṇikēcuvarar kōyil kalveṭṭu - Naṭarācar Maṇṭapa Teṉcuvar Kalveṭṭu",
     "alt_names": [],
     "url": "indexes/inscription_index.html#isc_6",
+    "places": [
+      "Thanjavur [l_2]"
+    ]
+  },
+  {
+    "type": "inscription",
+    "id": "isc_7",
+    "name": "Tañcāvūr Maṇikarṇikēcuvarar kōyil kalveṭṭu - Makāmaṇṭapa Kiḻakkucuvar Kalveṭṭu - 1",
+    "alt_names": [],
+    "url": "indexes/inscription_index.html#isc_7",
+    "places": [
+      "Thanjavur [l_2]"
+    ]
+  },
+  {
+    "type": "inscription",
+    "id": "isc_8",
+    "name": "Tañcāvūr Maṇikarṇikēcuvarar kōyil kalveṭṭu - Makāmaṇṭapa Kiḻakkucuvar Kalveṭṭu - 2",
+    "alt_names": [],
+    "url": "indexes/inscription_index.html#isc_8",
     "places": [
       "Thanjavur [l_2]"
     ]
