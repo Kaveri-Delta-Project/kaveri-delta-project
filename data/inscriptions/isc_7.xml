@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Inscription</title>
+        <respStmt>
+          <name>Dineshkumar Palani</name>
+          <resp>Contributor</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:id="isc_7">
+          <msIdentifier>
+            <msName type="preferred">Tañcāvūr Maṇikarṇikēcuvarar kōyil kalveṭṭu - Makāmaṇṭapa Kiḻakkucuvar Kalveṭṭu - 1</msName>
+          </msIdentifier>
+          <msContents>
+            <summary>
+              <orgName type="recipient">Temple</orgName>
+            </summary>
+          </msContents>
+          <physDesc>
+            <p>
+              <material>Stone</material>
+            </p>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate from="1892-12-19" to="1892-12-19">19 December 1892</origDate>
+              <origPlace key="l_2" type="Inscription">Thanjavur</origPlace>
+              <note type="general">On the east wall of the Makāmaṇṭapa in the Maṇikarṇikēcuvarar temple on the East main Street at Tañcāvūr</note>
+              <lang>Tamil</lang>
+            </origin>
+            <provenance>Deposit of Rs. 250 in the Tēvastāṉam Treasury on 12th November 1892 stipulating that the interest of Rs. 8  and Rs. 5 should be utilised for the Aṉṉāpiṣēkam and Apiṣēkam, Naivēttiyam respectively for the Patṉeṭṭām Perukku Festival of the Tañcāvūr Maṇikarṇikēcuvarar kōyil. </provenance>
+          </history>
+        </msDesc>
+        <listPerson>
+          <person ana="donor">
+            <persName key="p_73" role="dnr">Periya Tarmupāy Ammāl of Mɑṅkaḷa Vilācam</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_74" role="oth">Nakarāja Ramāji Paṇitar</persName>
+          </person>
+        </listPerson>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p/>
+    </body>
+  </text>
+</TEI>

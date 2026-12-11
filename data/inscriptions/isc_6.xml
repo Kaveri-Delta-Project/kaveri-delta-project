@@ -4,6 +4,10 @@
     <fileDesc>
       <titleStmt>
         <title>Sanskrit Project – Inscription</title>
+        <respStmt>
+          <name>Dineshkumar Palani</name>
+          <resp>Contributor</resp>
+        </respStmt>
       </titleStmt>
       <publicationStmt>
         <p>Unpublished research data</p>
@@ -34,7 +38,7 @@
         </msDesc>
         <listPerson>
           <person ana="donor">
-            <persName key="p_72" role="dnr">Akilāṇṭapāyi Ammāḷ</persName>
+            <persName key="p_72" role="dnr">Akilāṇṭapāyi Ammāḷ of Mɑṅkaḷa Vilācam</persName>
           </person>
         </listPerson>
       </sourceDesc>

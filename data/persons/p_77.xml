@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Person</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Born digital</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <listPerson>
+        <person xml:id="p_77" sex="F">
+          <persName type="preferred">Rāṇi Umāmpāpāyi</persName>
+          <persName type="variant">Senior Rāṇi of Civāji</persName>
+          <persName type="variant">Tēvastāṉa Ātīṉastar</persName>
+          <trait type="patron" key="p_76">
+            <label>Ṭ. Tuṟaicāmi Ayyaṅkār</label>
+          </trait>
+        </person>
+      </listPerson>
+    </body>
+  </text>
+</TEI>

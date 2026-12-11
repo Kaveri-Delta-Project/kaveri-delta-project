@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Inscription</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:id="isc_8">
+          <msIdentifier>
+            <msName type="preferred">Tañcāvūr Maṇikarṇikēcuvarar kōyil kalveṭṭu - Makāmaṇṭapa Kiḻakkucuvar Kalveṭṭu - 2</msName>
+          </msIdentifier>
+          <msContents>
+            <summary>
+              <orgName type="recipient">Temple</orgName>
+            </summary>
+          </msContents>
+          <physDesc>
+            <p>
+              <material>Stone</material>
+            </p>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate from="1897-04-23" to="1897-04-23">23 April 1897</origDate>
+              <origPlace key="l_2" type="Inscription">Thanjavur</origPlace>
+              <note type="general">On the east wall of the Makāmaṇṭapa in the Maṇikarṇikēcuvarar temple on the East main Street at Tañcāvūr</note>
+              <lang>Tamil</lang>
+            </origin>
+          </history>
+        </msDesc>
+        <listPerson>
+          <person ana="donor">
+            <persName key="p_75" role="dnr">Kōri Laṭcumipāy Ammāl of Maṅkaḷa Vilācam</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_76" role="pat">Ṭ. Tuṟaicāmi Ayyaṅkār</persName>
+          </person>
+        </listPerson>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p/>
+    </body>
+  </text>
+</TEI>

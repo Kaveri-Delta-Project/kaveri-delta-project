@@ -21,8 +21,7 @@
     <body>
       <listPerson>
         <person xml:id="p_72" sex="F">
-          <persName type="preferred"> Akilāṇṭapāyi Ammāḷ</persName>
-          <persName type="variant"> Akilāṇṭapāyi Ammāḷ of Mɑṅkaḷa Vilācam</persName>
+          <persName type="preferred">Akilāṇṭapāyi Ammāḷ of Mɑṅkaḷa Vilācam</persName>
         </person>
       </listPerson>
     </body>
