@@ -636,6 +636,40 @@
   },
   {
     "type": "person",
+    "id": "p_70",
+    "name": "Tīpāmpā Pāyi Cāhep",
+    "alt_names": [
+      "H.H.M. Tīpāmpā Pāyi Cāhep"
+    ],
+    "url": "indexes/person_index.html#p_70",
+    "places": [
+      "Thanjavur [l_2]"
+    ]
+  },
+  {
+    "type": "person",
+    "id": "p_71",
+    "name": "Tāma Kumāmpā Pāyi Cahēp",
+    "alt_names": [
+      "H.H.M Tāma Kumāmpā Pāyi Cahēp"
+    ],
+    "url": "indexes/person_index.html#p_71",
+    "places": [
+      "Thanjavur [l_2]"
+    ]
+  },
+  {
+    "type": "person",
+    "id": "p_72",
+    "name": "Akilāṇṭapāyi Ammāḷ",
+    "alt_names": [
+      "Akilāṇṭapāyi Ammāḷ of Mɑṅkaḷa Vilācam"
+    ],
+    "url": "indexes/person_index.html#p_72",
+    "places": []
+  },
+  {
+    "type": "person",
     "id": "p_8",
     "name": "Bhāskararāya Makhin",
     "alt_names": [
@@ -3413,6 +3447,18 @@
     "name": "Tañcavūr taṇṇīr toṭṭi kalveṭṭu",
     "alt_names": [],
     "url": "indexes/inscription_index.html#isc_4",
-    "places": []
+    "places": [
+      "Thanjavur [l_2]"
+    ]
+  },
+  {
+    "type": "inscription",
+    "id": "isc_6",
+    "name": "Tañcāvūr Maṇikarṇikēcuvarar kōyil kalveṭṭu - Naṭarācar Maṇṭapa Teṉcuvar Kalveṭṭu",
+    "alt_names": [],
+    "url": "indexes/inscription_index.html#isc_6",
+    "places": [
+      "Thanjavur [l_2]"
+    ]
   }
 ]
