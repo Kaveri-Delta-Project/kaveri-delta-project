@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Person</title>
+        <respStmt>
+          <name>Margherita Trento</name>
+          <resp>Contributor</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Born digital</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <listPerson>
+        <person xml:id="p_72" sex="F">
+          <persName type="preferred"> Akilāṇṭapāyi Ammāḷ</persName>
+          <persName type="variant"> Akilāṇṭapāyi Ammāḷ of Mɑṅkaḷa Vilācam</persName>
+        </person>
+      </listPerson>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Person</title>
+        <respStmt>
+          <name>Margherita Trento</name>
+          <resp>Contributor</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Born digital</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <listPerson>
+        <person xml:id="p_70">
+          <persName type="preferred">Tīpāmpā Pāyi Cāhep</persName>
+          <persName type="variant">H.H.M. Tīpāmpā Pāyi Cāhep</persName>
+          <trait type="member of family" key="p_64">
+            <label>Shivaji II</label>
+          </trait>
+          <trait type="member of family" key="p_71">
+            <label>Tāma Kumāmpā Pāyi Cahēp</label>
+          </trait>
+          <affiliation key="l_2" role="Resided">
+            <placeName>Thanjavur</placeName>
+          </affiliation>
+          <note>Married to Shivaji II</note>
+        </person>
+      </listPerson>
+    </body>
+  </text>
+</TEI>

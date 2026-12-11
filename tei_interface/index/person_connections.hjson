@@ -2084,6 +2084,16 @@
       inscription
       Shivaji II
     ]
+    [
+      p_70
+      person
+      Shivaji II
+    ]
+    [
+      p_71
+      person
+      Shivaji II
+    ]
   ]
   p_65:
   [
@@ -2153,6 +2163,50 @@
       w_153
       work
       Ayyādhvarin
+    ]
+  ]
+  p_70:
+  [
+    [
+      p_64
+      person
+      Tīpāmpā Pāyi Cāhep
+    ]
+    [
+      isc_4
+      inscription
+      Tīpāmpā Pāyi Cāhep
+    ]
+    [
+      p_71
+      person
+      Tīpāmpā Pāyi Cāhep
+    ]
+  ]
+  p_71:
+  [
+    [
+      p_64
+      person
+      Tāma Kumāmpā Pāyi Cahēp
+    ]
+    [
+      isc_4
+      inscription
+      Tāma Kumāmpā Pāyi Cahēp
+    ]
+    [
+      p_70
+      person
+      Tāma Kumāmpā Pāyi Cahēp
+    ]
+  ]
+  p_72:
+  [
+    [
+      isc_6
+      inscription
+      Akilāṇṭapāyi Ammāḷ
     ]
   ]
 }

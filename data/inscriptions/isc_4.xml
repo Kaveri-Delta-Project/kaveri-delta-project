@@ -19,7 +19,7 @@
           </msIdentifier>
           <msContents>
             <summary>
-              <orgName type="recipient" source="other">The city</orgName>
+              <orgName type="recipient" source="other">The city of Thanjavur</orgName>
             </summary>
           </msContents>
           <physDesc>
@@ -29,7 +29,8 @@
           </physDesc>
           <history>
             <origin>
-              <origDate from="1901-11-05" to="1901-11-05">5 November 1901</origDate>
+              <origDate from="1901-05-11" to="1901-05-11">11 May 1901</origDate>
+              <origPlace key="l_2" type="Inscription">Thanjavur</origPlace>
               <note type="general">The two women donors are identified as queens of Shivaji II (1832-1855), the last Maratha king of Thanjavur. </note>
               <lang>Tamil</lang>
             </origin>
@@ -37,6 +38,12 @@
           </history>
         </msDesc>
         <listPerson>
+          <person ana="donor">
+            <persName key="p_70" role="dnr">Tīpāmpā Pāyi Cāhep</persName>
+          </person>
+          <person ana="donor">
+            <persName key="p_71" role="dnr">Tāma Kumāmpā Pāyi Cahēp</persName>
+          </person>
           <person ana="associated">
             <persName key="p_64" role="oth">Shivaji II</persName>
           </person>

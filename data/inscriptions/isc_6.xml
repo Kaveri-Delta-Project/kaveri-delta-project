@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Inscription</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:id="isc_6">
+          <msIdentifier>
+            <msName type="preferred">Tañcāvūr Maṇikarṇikēcuvarar kōyil kalveṭṭu - Naṭarācar Maṇṭapa Teṉcuvar Kalveṭṭu</msName>
+          </msIdentifier>
+          <msContents>
+            <summary>
+              <orgName type="recipient">Temple</orgName>
+            </summary>
+          </msContents>
+          <physDesc>
+            <p>
+              <material>Stone</material>
+            </p>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate from="1865-09-13" to="1865-09-13">13 September 1865</origDate>
+              <origPlace key="l_2" type="Inscription">Thanjavur</origPlace>
+              <note type="general">On the south wall of the natarājar mandapa in the  Maṇikarṇikēcuvarar temple on the east main street at Tañcāvūr</note>
+            </origin>
+            <provenance>The Natarāja Maṇṭapa of the temple where the record is located</provenance>
+          </history>
+        </msDesc>
+        <listPerson>
+          <person ana="donor">
+            <persName key="p_72" role="dnr">Akilāṇṭapāyi Ammāḷ</persName>
+          </person>
+        </listPerson>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p/>
+    </body>
+  </text>
+</TEI>

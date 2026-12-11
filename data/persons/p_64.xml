@@ -18,6 +18,12 @@
       <listPerson>
         <person xml:id="p_64">
           <persName type="preferred">Shivaji II</persName>
+          <trait type="member of family" key="p_70">
+            <label>Tīpāmpā Pāyi Cāhep</label>
+          </trait>
+          <trait type="member of family" key="p_71">
+            <label>Tāma Kumāmpā Pāyi Cahēp</label>
+          </trait>
           <floruit from="1832-03-17" to="1855-10-29">17 March 1832 – 29 October 1855</floruit>
         </person>
       </listPerson>
