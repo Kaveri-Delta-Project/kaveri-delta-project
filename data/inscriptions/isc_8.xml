@@ -4,6 +4,10 @@
     <fileDesc>
       <titleStmt>
         <title>Sanskrit Project – Inscription</title>
+        <respStmt>
+          <name>Dineshkumar Palani</name>
+          <resp>Contributor</resp>
+        </respStmt>
       </titleStmt>
       <publicationStmt>
         <p>Unpublished research data</p>
@@ -27,9 +31,12 @@
             <origin>
               <origDate from="1897-04-23" to="1897-04-23">23 April 1897</origDate>
               <origPlace key="l_2" type="Inscription">Thanjavur</origPlace>
-              <note type="general">On the east wall of the Makāmaṇṭapa in the Maṇikarṇikēcuvarar temple on the East main Street at Tañcāvūr</note>
+              <note type="general">On the east wall of the Makāmaṇṭapa in the Maṇikarṇikēcuvarar temple on the East main Street at Tañcāvūr.</note>
+              <note type="general">This inscription shows Umāmpāpāyi has became the senior queen after the demise of Kāmāṭciampāpāyi in 1892. </note>
               <lang>Tamil</lang>
+              <lang>English</lang>
             </origin>
+            <provenance>Deposit of Rs. 1000 to the Tēvastāṉam Treasury stipulating that the interest of Rs. 60 should be utilised for the Naivēttiyam of Kālacanti at the Tañcāvūr Maṇikarṇikēcuvarar kōyil.</provenance>
           </history>
         </msDesc>
         <listPerson>
