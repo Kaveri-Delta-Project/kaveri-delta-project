@@ -713,6 +713,18 @@
   },
   {
     "type": "person",
+    "id": "p_78",
+    "name": "Kōpāla Tātāci Paṇṭitar",
+    "alt_names": [
+      "Subedar (cupētār) of Parangipettai"
+    ],
+    "url": "indexes/person_index.html#p_78",
+    "places": [
+      "Parangipettai [l_80]"
+    ]
+  },
+  {
+    "type": "person",
     "id": "p_8",
     "name": "Bhāskararāya Makhin",
     "alt_names": [
@@ -1210,12 +1222,28 @@
   },
   {
     "type": "place",
+    "id": "l_79",
+    "name": "Mammangalam",
+    "alt_names": [],
+    "url": "indexes/place_index.html#l_79"
+  },
+  {
+    "type": "place",
     "id": "l_8",
     "name": "Thiruvaiyaru",
     "alt_names": [
       "Pañcanada/Pañcanadī"
     ],
     "url": "indexes/place_index.html#l_8"
+  },
+  {
+    "type": "place",
+    "id": "l_80",
+    "name": "Parangipettai",
+    "alt_names": [
+      "Porto Novo"
+    ],
+    "url": "indexes/place_index.html#l_80"
   },
   {
     "type": "place",
@@ -3523,5 +3551,13 @@
     "places": [
       "Thanjavur [l_2]"
     ]
+  },
+  {
+    "type": "inscription",
+    "id": "isc_9",
+    "name": "Mammaṅkalam Kalveṭṭu",
+    "alt_names": [],
+    "url": "indexes/inscription_index.html#isc_9",
+    "places": []
   }
 ]
