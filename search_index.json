@@ -725,6 +725,17 @@
   },
   {
     "type": "person",
+    "id": "p_79",
+    "name": "Sambhaji",
+    "alt_names": [
+      "Sambhajiraje Shivajiraje Bhonsle",
+      "Shambhuraje"
+    ],
+    "url": "indexes/person_index.html#p_79",
+    "places": []
+  },
+  {
+    "type": "person",
     "id": "p_8",
     "name": "Bhāskararāya Makhin",
     "alt_names": [
@@ -737,6 +748,39 @@
       "Thiruvidaimarudur [l_6]",
       "Thirukoteeswarar Temple [l_54]",
       "Mahalingeswarar Temple [l_7]"
+    ]
+  },
+  {
+    "type": "person",
+    "id": "p_80",
+    "name": "Ekoji I Bhonsle",
+    "alt_names": [
+      "Vyankojirajah Bhonsle"
+    ],
+    "url": "indexes/person_index.html#p_80",
+    "places": [
+      "Thanjavur [l_2]"
+    ]
+  },
+  {
+    "type": "person",
+    "id": "p_81",
+    "name": "Nāṭṭar Karalai Kōneri",
+    "alt_names": [],
+    "url": "indexes/person_index.html#p_81",
+    "places": []
+  },
+  {
+    "type": "person",
+    "id": "p_82",
+    "name": "Tukkoji",
+    "alt_names": [
+      "Tukkoji Bhonsle",
+      "Maharaja of Thanjavur"
+    ],
+    "url": "indexes/person_index.html#p_82",
+    "places": [
+      "Thanjavur [l_2]"
     ]
   },
   {
@@ -3558,6 +3602,8 @@
     "name": "Mammaṅkalam Kalveṭṭu",
     "alt_names": [],
     "url": "indexes/inscription_index.html#isc_9",
-    "places": []
+    "places": [
+      "Mammangalam [l_79]"
+    ]
   }
 ]
