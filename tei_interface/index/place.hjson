@@ -100,6 +100,10 @@
     name: Mahalingeswarar Temple
   }
   {
+    xml_id: l_79
+    name: Mammangalam
+  }
+  {
     xml_id: l_5
     name: Mannargudi
   }
@@ -126,6 +130,10 @@
   {
     xml_id: l_64
     name: Pancanadesvara temple
+  }
+  {
+    xml_id: l_80
+    name: Parangipettai
   }
   {
     xml_id: l_71

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Inscription</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:id="isc_9">
+          <msIdentifier>
+            <msName type="preferred">Mammaṅkalam Kalveṭṭu</msName>
+          </msIdentifier>
+          <msContents>
+            <summary>                            
+                        </summary>
+          </msContents>
+          <physDesc>
+            <p>
+              <material>Stone</material>
+            </p>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate from="1683" to="1683">1683</origDate>
+              <note type="general">On a slab in a channel in the village of Mammangalam, in the Arcot district</note>
+            </origin>
+          </history>
+        </msDesc>
+        <listPerson>
+          <person ana="donor">
+            <persName key="p_78" role="dnr">Kōpāla Tātāci Paṇṭitar</persName>
+          </person>
+        </listPerson>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p/>
+    </body>
+  </text>
+</TEI>
