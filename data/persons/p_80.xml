@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Person</title>
+        <respStmt>
+          <name>Dineshkumar Palani</name>
+          <resp>Contributor</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Born digital</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <listPerson>
+        <person xml:id="p_80" sex="M">
+          <persName type="preferred">Ekoji I Bhonsle </persName>
+          <persName type="variant">Vyankojirajah Bhonsle</persName>
+          <trait type="member of family" key="p_79">
+            <label>Sambhaji</label>
+          </trait>
+          <trait type="father" key="p_82">
+            <label>Tukkoji</label>
+          </trait>
+          <idno type="Wikidata">Q5350530</idno>
+          <birth when="1632">1632</birth>
+          <death when="1686">1686</death>
+          <affiliation key="l_2" role="Ruler">
+            <placeName>Thanjavur</placeName>
+          </affiliation>
+        </person>
+      </listPerson>
+    </body>
+  </text>
+</TEI>

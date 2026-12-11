@@ -4,6 +4,10 @@
     <fileDesc>
       <titleStmt>
         <title>Sanskrit Project – Inscription</title>
+        <respStmt>
+          <name>Dineshkumar Palani</name>
+          <resp>Contributor</resp>
+        </respStmt>
       </titleStmt>
       <publicationStmt>
         <p>Unpublished research data</p>
@@ -14,8 +18,9 @@
             <msName type="preferred">Mammaṅkalam Kalveṭṭu</msName>
           </msIdentifier>
           <msContents>
-            <summary>                            
-                        </summary>
+            <summary>
+              <orgName type="recipient">Temple</orgName>
+            </summary>
           </msContents>
           <physDesc>
             <p>
@@ -25,13 +30,26 @@
           <history>
             <origin>
               <origDate from="1683" to="1683">1683</origDate>
+              <origPlace key="l_79" type="Inscription">Mammangalam</origPlace>
               <note type="general">On a slab in a channel in the village of Mammangalam, in the Arcot district</note>
+              <note type="general">The land donated is in Piṭavūr, but the village cannot be identified today </note>
+              <note type="general">This is inscription has an interesting closing imprecation: for Brahmins and Śudras, disrespecting the gift is like killing a cow on the banks of the Ganges ; for Muslims, it's like killing a pig in a mosque.</note>
             </origin>
+            <provenance>Permanent land endowment (sarvamāṉyam)</provenance>
           </history>
         </msDesc>
         <listPerson>
           <person ana="donor">
             <persName key="p_78" role="dnr">Kōpāla Tātāci Paṇṭitar</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_79" role="oth">Sambhaji</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_81" role="oth">Nāṭṭar Karalai Kōneri</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_82" role="hnr">Tukkoji</persName>
           </person>
         </listPerson>
       </sourceDesc>

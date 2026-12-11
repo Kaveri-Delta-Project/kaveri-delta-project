@@ -233,6 +233,16 @@
       inscription
       Thanjavur
     ]
+    [
+      p_80
+      person
+      Thanjavur
+    ]
+    [
+      p_82
+      person
+      Thanjavur
+    ]
   ]
   l_14:
   [
@@ -506,6 +516,14 @@
       p_78
       person
       Parangipettai
+    ]
+  ]
+  l_79:
+  [
+    [
+      isc_9
+      inscription
+      Mammangalam
     ]
   ]
 }

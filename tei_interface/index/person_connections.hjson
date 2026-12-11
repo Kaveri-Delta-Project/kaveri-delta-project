@@ -2262,4 +2262,51 @@
       Kōpāla Tātāci Paṇṭitar
     ]
   ]
+  p_79:
+  [
+    [
+      p_80
+      person
+      Sambhaji
+    ]
+    [
+      isc_9
+      inscription
+      Sambhaji
+    ]
+  ]
+  p_80:
+  [
+    [
+      p_79
+      person
+      Ekoji I Bhonsle
+    ]
+    [
+      p_82
+      person
+      Ekoji I Bhonsle
+    ]
+  ]
+  p_81:
+  [
+    [
+      isc_9
+      inscription
+      Nāṭṭar Karalai Kōneri
+    ]
+  ]
+  p_82:
+  [
+    [
+      p_80
+      person
+      Tukkoji
+    ]
+    [
+      isc_9
+      inscription
+      Tukkoji
+    ]
+  ]
 }

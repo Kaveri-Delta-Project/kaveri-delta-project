@@ -48,6 +48,10 @@
     name: Cokkanātha Makhin (younger)
   }
   {
+    xml_id: p_80
+    name: Ekoji I Bhonsle
+  }
+  {
     xml_id: p_39
     name: Gaṅgādhara Sarasvatī
   }
@@ -102,6 +106,10 @@
   {
     xml_id: p_57
     name: Nārāyaṇa Dīkṣita
+  }
+  {
+    xml_id: p_81
+    name: Nāṭṭar Karalai Kōneri
   }
   {
     xml_id: p_1
@@ -160,6 +168,10 @@
     name: Sadāśivendra Sarasvatī
   }
   {
+    xml_id: p_79
+    name: Sambhaji
+  }
+  {
     xml_id: p_42
     name: Sarabhoji
   }
@@ -194,6 +206,10 @@
   {
     xml_id: p_5
     name: Tryambakarāya Makhin
+  }
+  {
+    xml_id: p_82
+    name: Tukkoji
   }
   {
     xml_id: p_47
