@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Inscription</title>
+        <respStmt>
+          <name>Margherita Trento</name>
+          <resp>Contributor</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:id="isc_12">
+          <msIdentifier>
+            <msName type="preferred">Vaittīcuvaraṉ kōyil kalveṭṭukaḷ - 1</msName>
+          </msIdentifier>
+          <msContents>
+            <summary>                            
+                        </summary>
+          </msContents>
+          <physDesc>
+            <p>
+              <material>Stone</material>
+            </p>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate from="1767" to="1767">1767</origDate>
+              <origPlace key="l_83" type="Inscription">Vaitheeswarankoil Temple</origPlace>
+              <note type="bibliographical" source="other" subtype="421 of 1918 - 19."> A. R. E.</note>
+              <note type="general">On the eastern side of the mandapam located near the steps on the northern side of the Sittāmirta pond.  </note>
+              <note type="general">Record of completion of renovation and construction work in the temple: the four enclosure walls of the temple's second precinct, the cloistered verandah, and the mandapam surrounding the Goddess's shrine were constructed in stone. </note>
+              <lang>Tamil</lang>
+            </origin>
+            <provenance>Restoration</provenance>
+          </history>
+        </msDesc>
+        <listPerson>
+          <person ana="donor">
+            <persName key="p_85" role="dnr">Mallārci Kāṭē</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_86" role="oth">Thuljaji</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_87" role="oth">Civañāṉa Tēcika Campantar</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_88" role="oth">Muttukkumāracāmi Tampirāṉ</persName>
+          </person>
+        </listPerson>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p/>
+    </body>
+  </text>
+</TEI>

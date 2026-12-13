@@ -40,6 +40,14 @@
     name: Brahmasri Paruthiyur Krishna Sastri
   }
   {
+    xml_id: p_83
+    name: Cevattu Ceṭṭiyār
+  }
+  {
+    xml_id: p_87
+    name: Civañāṉa Tēcika Campantar
+  }
+  {
     xml_id: p_3
     name: Cokkanātha Makhin
   }
@@ -72,6 +80,10 @@
     name: Kuppusvāmī Śāstrī
   }
   {
+    xml_id: p_84
+    name: Kurunāta Ceṭṭiyā
+  }
+  {
     xml_id: p_78
     name: Kōpāla Tātāci Paṇṭitar
   }
@@ -88,8 +100,20 @@
     name: Kṛṣṇānanda Sarasvatī
   }
   {
+    xml_id: p_89
+    name: Mallik Konti Makā Rāyar Śrī Reṅka Rāyar
+  }
+  {
+    xml_id: p_85
+    name: Mallārci Kāṭē
+  }
+  {
     xml_id: p_52
     name: Muddurāma Kavi
+  }
+  {
+    xml_id: p_88
+    name: Muttukkumāracāmi Tampirāṉ
   }
   {
     xml_id: p_62
@@ -198,6 +222,10 @@
   {
     xml_id: p_35
     name: Sudarśana Sūri
+  }
+  {
+    xml_id: p_86
+    name: Thuljaji
   }
   {
     xml_id: p_56

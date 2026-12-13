@@ -1,5 +1,9 @@
 [
   {
+    xml_id: isc_11
+    name: Kīḻkkōyilpaṭṭu pūlōkanātar kōyil kalveṭṭu
+  }
+  {
     xml_id: isc_9
     name: Mammaṅkalam Kalveṭṭu
   }
@@ -30,5 +34,17 @@
   {
     xml_id: isc_6
     name: Tañcāvūr Maṇikarṇikēcuvarar kōyil kalveṭṭu - Naṭarācar Maṇṭapa Teṉcuvar Kalveṭṭu
+  }
+  {
+    xml_id: isc_10
+    name: Tiruvārūrt tiyākarācar kōyil kalveṭṭu
+  }
+  {
+    xml_id: isc_12
+    name: Vaittīcuvaraṉ kōyil kalveṭṭukaḷ - 1
+  }
+  {
+    xml_id: isc_13
+    name: Āccāḷpuram Civalōkattiyāka Īcuvarar kōyil kalveṭṭu
   }
 ]

@@ -243,6 +243,16 @@
       person
       Thanjavur
     ]
+    [
+      p_86
+      person
+      Thanjavur
+    ]
+    [
+      p_86
+      person
+      Thanjavur
+    ]
   ]
   l_14:
   [
@@ -524,6 +534,51 @@
       isc_9
       inscription
       Mammangalam
+    ]
+  ]
+  l_81:
+  [
+    [
+      isc_10
+      inscription
+      Thiruvarur
+    ]
+  ]
+  l_82:
+  [
+    [
+      isc_11
+      inscription
+      Kilakkoyilpattu
+    ]
+  ]
+  l_83:
+  [
+    [
+      isc_12
+      inscription
+      Vaitheeswarankoil Temple
+    ]
+    [
+      p_88
+      person
+      Vaitheeswarankoil Temple
+    ]
+  ]
+  l_84:
+  [
+    [
+      p_85
+      person
+      Sirkali
+    ]
+  ]
+  l_85:
+  [
+    [
+      isc_13
+      inscription
+      Achalpuram Shivalokathyagar Temple
     ]
   ]
 }

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Inscription</title>
+        <respStmt>
+          <name>Margherita Trento</name>
+          <resp>Contributor</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:id="isc_10">
+          <msIdentifier>
+            <msName type="preferred">Tiruvārūrt tiyākarācar kōyil kalveṭṭu</msName>
+          </msIdentifier>
+          <msContents>
+            <summary>                            
+                        </summary>
+          </msContents>
+          <physDesc>
+            <p>
+              <material>Stone</material>
+            </p>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate from="1717" to="1717">1717</origDate>
+              <origPlace key="l_81" type="Inscription">Thiruvarur</origPlace>
+              <note type="bibliographical" source="other" subtype="XVI No. 580">South Indian Inscriptions</note>
+              <note type="bibliographical" source="other" subtype="535 of 1904">A.R.E.</note>
+              <note type="general">This inscription is on a stone slab embedded in the ground on the western side of the sanctum in the first prakāra of the Tiyākarācar kōyil in Thiruvarur. </note>
+              <note type="general">Record of completion of restoration work throughout Tiyākarāca Cuvāmiyār, Vaṉmikiṉāta Cuvāmiyār temples by replacing the substance called aṭṭapantaṉam - a kind of prepared paste or cement used at the base of a stone idol to fix it firmly, and made of eight ingredients. </note>
+              <lang>Tamil</lang>
+            </origin>
+            <provenance>Restoration</provenance>
+          </history>
+        </msDesc>
+        <listPerson>
+          <person ana="donor">
+            <persName key="p_10" role="dnr">Serfoji Bhonsle</persName>
+          </person>
+        </listPerson>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p/>
+    </body>
+  </text>
+</TEI>

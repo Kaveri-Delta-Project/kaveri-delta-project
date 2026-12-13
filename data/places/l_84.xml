@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Place</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Born digital</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <listPlace>
+        <place xml:id="l_84">
+          <placeName type="preferred">Sirkali</placeName>
+          <placeName type="variant">Cīkāḻi</placeName>
+          <placeName type="variant">Sirkazhi</placeName>
+          <placeName type="variant">Siyali</placeName>
+          <desc type="function">City/Town</desc>
+          <idno type="Wikidata">Q1278427</idno>
+          <note type="coordinates">11.241130501811192, 79.73700317524944</note>
+        </place>
+      </listPlace>
+    </body>
+  </text>
+</TEI>

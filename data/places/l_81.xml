@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Place</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Born digital</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <listPlace>
+        <place xml:id="l_81">
+          <placeName type="preferred">Thiruvarur</placeName>
+          <placeName type="variant">Tiruvarur</placeName>
+          <desc type="function">City/Town</desc>
+          <idno type="Wikidata">Q1025399</idno>
+          <note type="coordinates">10.772159630030025, 79.63277125137739</note>
+        </place>
+      </listPlace>
+    </body>
+  </text>
+</TEI>

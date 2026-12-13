@@ -1,5 +1,9 @@
 [
   {
+    xml_id: l_85
+    name: Achalpuram Shivalokathyagar Temple
+  }
+  {
     xml_id: l_13
     name: Adaiyapalam
   }
@@ -66,6 +70,10 @@
   {
     xml_id: l_26
     name: Karunaswamy Temple
+  }
+  {
+    xml_id: l_82
+    name: Kilakkoyilpattu
   }
   {
     xml_id: l_76
@@ -160,6 +168,10 @@
     name: Sengalipuram
   }
   {
+    xml_id: l_84
+    name: Sirkali
+  }
+  {
     xml_id: l_45
     name: Someshvarapuram
   }
@@ -220,6 +232,10 @@
     name: Thiruvalangadu (Delta)
   }
   {
+    xml_id: l_81
+    name: Thiruvarur
+  }
+  {
     xml_id: l_9
     name: Thiruvavaduthurai Adhinam
   }
@@ -250,6 +266,10 @@
   {
     xml_id: l_59
     name: Utpaleswarar Shiva Temple
+  }
+  {
+    xml_id: l_83
+    name: Vaitheeswarankoil Temple
   }
   {
     xml_id: l_58

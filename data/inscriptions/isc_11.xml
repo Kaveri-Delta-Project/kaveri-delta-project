@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Inscription</title>
+        <respStmt>
+          <name>Margherita Trento</name>
+          <resp>Contributor</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:id="isc_11">
+          <msIdentifier>
+            <msName type="preferred">Kīḻkkōyilpaṭṭu pūlōkanātar kōyil kalveṭṭu</msName>
+          </msIdentifier>
+          <msContents>
+            <summary>
+              <orgName type="recipient">Temple</orgName>
+            </summary>
+          </msContents>
+          <physDesc>
+            <p>
+              <material>Stone</material>
+            </p>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate from="1743-08-30" to="1743-06-30">30 August 1743</origDate>
+              <origPlace key="l_82" type="Inscription">Kilakkoyilpattu</origPlace>
+              <note type="bibliographical" source="other" subtype="310 of 1965-66">A.R.E.</note>
+              <note type="general">In the mahamandapam of the  Bulokanatar temple at Kilakkoyilpattu, Valangaiman taluk, Thanjavur District.</note>
+              <note type="general">Dedicated to Pūminātar and Pūlōka Nāyaki, the god and goddess in of the temple.</note>
+              <lang>Tamil</lang>
+            </origin>
+            <provenance>Restoration (tiruppaṇi)</provenance>
+          </history>
+        </msDesc>
+        <listPerson>
+          <person ana="donor">
+            <persName key="p_83" role="dnr">Cevattu Ceṭṭiyār</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_82" role="oth">Tukkoji</persName>
+          </person>
+        </listPerson>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p/>
+    </body>
+  </text>
+</TEI>

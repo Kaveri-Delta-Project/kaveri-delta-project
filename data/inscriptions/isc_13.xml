@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanskrit Project – Inscription</title>
+        <respStmt>
+          <name>Margherita Trento</name>
+          <resp>Contributor</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:id="isc_13">
+          <msIdentifier>
+            <msName type="preferred">Āccāḷpuram Civalōkattiyāka Īcuvarar kōyil kalveṭṭu</msName>
+          </msIdentifier>
+          <msContents>
+            <summary>
+              <orgName type="recipient" source="other">The God Shivalokathyagar </orgName>
+            </summary>
+          </msContents>
+          <physDesc>
+            <p>
+              <material>Stone</material>
+            </p>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate from="1682" to="1682">1682</origDate>
+              <origPlace key="l_85" type="Inscription">Achalpuram Shivalokathyagar Temple</origPlace>
+              <note type="bibliographical" source="other" subtype="540 of 1918."> A. R. E. </note>
+              <note type="general">On a stone slab near the flagpole within the Shivalokathyagar Temple in Achalpuram (near Sirkazhi).  </note>
+              <note type="general">Donation made by a group of devotees, including a Brahmin (ayyaṉ), many Pillais, and probably soldiers (or Vanniyars) </note>
+              <note type="general">The inscription includes a long list of names </note>
+              <lang>Tamil</lang>
+            </origin>
+            <provenance>Permanent land endowment (sarvamāṉyam)</provenance>
+          </history>
+        </msDesc>
+        <listPerson>
+          <person ana="associated">
+            <persName key="p_6" role="oth">Śāhaji I (of Thanjavur)</persName>
+          </person>
+          <person ana="associated">
+            <persName key="p_89" role="oth">Mallik Konti Makā Rāyar Śrī Reṅka Rāyar</persName>
+          </person>
+        </listPerson>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p/>
+    </body>
+  </text>
+</TEI>

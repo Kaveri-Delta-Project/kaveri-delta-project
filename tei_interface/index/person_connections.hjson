@@ -543,6 +543,11 @@
       person
       Śāhaji I (of Thanjavur)
     ]
+    [
+      isc_13
+      inscription
+      Śāhaji I (of Thanjavur)
+    ]
   ]
   p_5:
   [
@@ -736,6 +741,11 @@
     [
       w_157
       work
+      Serfoji Bhonsle
+    ]
+    [
+      isc_10
+      inscription
       Serfoji Bhonsle
     ]
   ]
@@ -2307,6 +2317,72 @@
       isc_9
       inscription
       Tukkoji
+    ]
+    [
+      isc_11
+      inscription
+      Tukkoji
+    ]
+  ]
+  p_83:
+  [
+    [
+      p_84
+      person
+      Cevattu Ceṭṭiyār
+    ]
+    [
+      isc_11
+      inscription
+      Cevattu Ceṭṭiyār
+    ]
+  ]
+  p_84:
+  [
+    [
+      p_83
+      person
+      Kurunāta Ceṭṭiyā
+    ]
+  ]
+  p_85:
+  [
+    [
+      isc_12
+      inscription
+      Mallārci Kāṭē
+    ]
+  ]
+  p_86:
+  [
+    [
+      isc_12
+      inscription
+      Thuljaji
+    ]
+  ]
+  p_87:
+  [
+    [
+      isc_12
+      inscription
+      Civañāṉa Tēcika Campantar
+    ]
+  ]
+  p_88:
+  [
+    [
+      isc_12
+      inscription
+      Muttukkumāracāmi Tampirāṉ
+    ]
+  ]
+  p_89:
+  [
+    [
+      isc_13
+      inscription
+      Mallik Konti Makā Rāyar Śrī Reṅka Rāyar
     ]
   ]
 }
