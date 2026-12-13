@@ -785,6 +785,75 @@
   },
   {
     "type": "person",
+    "id": "p_83",
+    "name": "Cevattu Ceṭṭiyār",
+    "alt_names": [],
+    "url": "indexes/person_index.html#p_83",
+    "places": []
+  },
+  {
+    "type": "person",
+    "id": "p_84",
+    "name": "Kurunāta Ceṭṭiyā",
+    "alt_names": [],
+    "url": "indexes/person_index.html#p_84",
+    "places": []
+  },
+  {
+    "type": "person",
+    "id": "p_85",
+    "name": "Mallārci Kāṭē",
+    "alt_names": [
+      "Rāv/Rāyār, in charge of the region (cīmai) of Cīkāḻi"
+    ],
+    "url": "indexes/person_index.html#p_85",
+    "places": [
+      "Sirkali [l_84]"
+    ]
+  },
+  {
+    "type": "person",
+    "id": "p_86",
+    "name": "Thuljaji",
+    "alt_names": [
+      "Thuljaji Bhonsle",
+      "Tullasu Rasa",
+      "Tuḷacā Makārācā"
+    ],
+    "url": "indexes/person_index.html#p_86",
+    "places": [
+      "Thanjavur [l_2]",
+      "Thanjavur [l_2]"
+    ]
+  },
+  {
+    "type": "person",
+    "id": "p_87",
+    "name": "Civañāṉa Tēcika Campantar",
+    "alt_names": [],
+    "url": "indexes/person_index.html#p_87",
+    "places": []
+  },
+  {
+    "type": "person",
+    "id": "p_88",
+    "name": "Muttukkumāracāmi Tampirāṉ",
+    "alt_names": [],
+    "url": "indexes/person_index.html#p_88",
+    "places": [
+      "Vaitheeswarankoil Temple [l_83]"
+    ]
+  },
+  {
+    "type": "person",
+    "id": "p_89",
+    "name": "Mallik Konti Makā Rāyar Śrī Reṅka Rāyar",
+    "alt_names": [],
+    "url": "indexes/person_index.html#p_89",
+    "places": []
+  },
+  {
+    "type": "person",
     "id": "p_9",
     "name": "Ḍhuṇḍirāja Vyāsa",
     "alt_names": [],
@@ -1288,6 +1357,50 @@
       "Porto Novo"
     ],
     "url": "indexes/place_index.html#l_80"
+  },
+  {
+    "type": "place",
+    "id": "l_81",
+    "name": "Thiruvarur",
+    "alt_names": [
+      "Tiruvarur"
+    ],
+    "url": "indexes/place_index.html#l_81"
+  },
+  {
+    "type": "place",
+    "id": "l_82",
+    "name": "Kilakkoyilpattu",
+    "alt_names": [
+      "Kīḻkkōyilpaṭṭu",
+      "Keelakoil Pathu"
+    ],
+    "url": "indexes/place_index.html#l_82"
+  },
+  {
+    "type": "place",
+    "id": "l_83",
+    "name": "Vaitheeswarankoil Temple",
+    "alt_names": [],
+    "url": "indexes/place_index.html#l_83"
+  },
+  {
+    "type": "place",
+    "id": "l_84",
+    "name": "Sirkali",
+    "alt_names": [
+      "Cīkāḻi",
+      "Sirkazhi",
+      "Siyali"
+    ],
+    "url": "indexes/place_index.html#l_84"
+  },
+  {
+    "type": "place",
+    "id": "l_85",
+    "name": "Achalpuram Shivalokathyagar Temple",
+    "alt_names": [],
+    "url": "indexes/place_index.html#l_85"
   },
   {
     "type": "place",
@@ -3534,6 +3647,46 @@
     "url": "indexes/inscription_index.html#isc_1",
     "places": [
       "Pāṇṭuraṅka pajaṉai kōyil [l_71]"
+    ]
+  },
+  {
+    "type": "inscription",
+    "id": "isc_10",
+    "name": "Tiruvārūrt tiyākarācar kōyil kalveṭṭu",
+    "alt_names": [],
+    "url": "indexes/inscription_index.html#isc_10",
+    "places": [
+      "Thiruvarur [l_81]"
+    ]
+  },
+  {
+    "type": "inscription",
+    "id": "isc_11",
+    "name": "Kīḻkkōyilpaṭṭu pūlōkanātar kōyil kalveṭṭu",
+    "alt_names": [],
+    "url": "indexes/inscription_index.html#isc_11",
+    "places": [
+      "Kilakkoyilpattu [l_82]"
+    ]
+  },
+  {
+    "type": "inscription",
+    "id": "isc_12",
+    "name": "Vaittīcuvaraṉ kōyil kalveṭṭukaḷ - 1",
+    "alt_names": [],
+    "url": "indexes/inscription_index.html#isc_12",
+    "places": [
+      "Vaitheeswarankoil Temple [l_83]"
+    ]
+  },
+  {
+    "type": "inscription",
+    "id": "isc_13",
+    "name": "Āccāḷpuram Civalōkattiyāka Īcuvarar kōyil kalveṭṭu",
+    "alt_names": [],
+    "url": "indexes/inscription_index.html#isc_13",
+    "places": [
+      "Achalpuram Shivalokathyagar Temple [l_85]"
     ]
   },
   {
