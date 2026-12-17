@@ -144,9 +144,22 @@
    Responsive layout
    ============================================================ */
 
-/* Reduce popup width on smaller screens to keep it within the viewport. */
+/* Move windows on smaller screens to keep within the viewport. */
 @media (max-width: 768px) {
     .leaflet-popup-content {
         max-width: 80vw;   /* responsive width */
+    }
+    .map-legend {
+        top: 10px;
+        left: 50px;
+        bottom: auto;
+    }
+    .scale-selector {
+        top: 10px;
+        left: 200px;
+        bottom: auto;
+    }
+    .leaflet-right .leaflet-control {
+        margin-right: 5px;
     }
 }
