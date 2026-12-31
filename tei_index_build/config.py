@@ -564,6 +564,10 @@ TEMPLATE_CONFIG = {
         "html": "New Catalogus Catalogorum (NCC). Vols 1–36.",
         "identifier": "ncc"
         },
+        "Irācu, Ce (1987). Tañcai Marāṭṭiyar Kalveṭṭukkaḷ. Tanjore: Tamil University.": {
+        "html": "Irācu, Ce (1987). <i>Tañcai Marāṭṭiyar Kalveṭṭukkaḷ</i>. Tanjore: Tamil University.",
+        "identifier": "iracu1987"
+        },
         "Thangaswami, R (1980). A Bibliographical Survey of Advaita Vedānta Literature. Madras: Rathnam Press": {
         "html": "Thangaswami, R (1980). <i>A Bibliographical Survey of Advaita Vedānta Literature</i>. Madras: Rathnam Press",
         "identifier": "thangaswami1980"
